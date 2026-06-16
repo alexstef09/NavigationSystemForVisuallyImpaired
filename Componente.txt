@@ -1,0 +1,26 @@
+1)https://www.sparkfun.com/products/11113 - Arduino Pro Mini;
+
+2)https://cleste.ro/senzor-ultrasonic-hc-sr04.html - Senzor Ultrasonic;
+
+
+3)https://www.emag.ro/set-65-fire-jumper-cl59/pd/DKJ66JBBM/?X-Search-Id=6d191b120ebf670e0458&X-Product-Id=34483149&X-Search-Page=1&X-Search-Position=0&X-Section=search&X-MB=0&X-Search-Action=view
+Fire tip jumper;
+
+
+4)https://www.emag.ro/buzzer-activ-5v-12mm-x-10mm-arduino-04fce/pd/DNLSNMMBM/?X-Search-Id=b3848a4bb17a9f4b1e2b&X-Product-Id=57727870&X-Search-Page=1&X-Search-Position=4&X-Section=search&X-MB=0&X-Search-Action=view
+Buzzer;
+
+5)https://www.emag.ro/placa-de-dezvoltare-compatibila-arduino-nano-v3-cl04/pd/D69C2JBBM/?X-Search-Id=17dcc033cec9710ebca3&X-Product-Id=72738520&X-Search-Page=1&X-Search-Position=0&X-Section=search&X-MB=0&X-Search-Action=view
+Arduino Nano V3
+
+
+
+6) https://www.sparkfun.com/products/12660
+Shield
+
+7)https://www.sparkfun.com/products/11028
+
+Accelerometru
+
+8)https://www.browndoggadgets.com/products/solar-roach-disc-motor
+Motor autolipitor
